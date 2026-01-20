@@ -239,3 +239,25 @@ print(pc_game.getName())
 print(ps4_game.getName())
 print(xbox_game.getName())
 print(mobile_game.getName())
+
+
+class Vehicle:
+    def drive(self):
+        print("Это транспортное средство движется.")
+
+class Car(Vehicle):
+    def drive(self):
+        print("Машина едет по дороге, вращая четыре колеса.")
+
+class Bicycle(Vehicle):
+    def drive(self):
+        print("Велосипед бесшумно катится, пока водитель крутит педали.")
+
+class Boat(Vehicle):
+    def drive(self):
+        print("Лодка плывет по воде, оставляя за собой след.")
+
+vehicles = [Car(), Bicycle(), Boat()]
+
+for transport in vehicles:
+    transport.drive()
